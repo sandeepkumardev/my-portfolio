@@ -1,0 +1,10 @@
+@import "mixins";
+@import "variables";
+
+.footer {
+  @include flexCenter;
+
+  border-top: 1px solid $border-color;
+  padding: 10px 20px;
+  height: $footer-height;
+}

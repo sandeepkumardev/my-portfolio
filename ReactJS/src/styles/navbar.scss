@@ -1,0 +1,10 @@
+@import "variables";
+@import "mixins";
+
+.navbar {
+  border-bottom: 1px solid $border-color;
+  padding: 10px 20px;
+  height: $navbar-height;
+
+  @include alignCenter;
+}
